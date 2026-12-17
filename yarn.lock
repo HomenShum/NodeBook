@@ -9205,13 +9205,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"convex@npm:^1.42.3":
-  version: 1.42.3
-  resolution: "convex@npm:1.42.3"
+"convex@npm:1.52.0":
+  version: 1.52.0
+  resolution: "convex@npm:1.52.0"
   dependencies:
     esbuild: "npm:0.27.0"
     prettier: "npm:^3.0.0"
-    ws: "npm:8.21.0"
+    ws: "npm:8.23.1"
   peerDependencies:
     "@auth0/auth0-react": ^2.0.1
     "@clerk/clerk-react": ^4.12.8 || ^5.0.0
@@ -9228,7 +9228,7 @@ __metadata:
       optional: true
   bin:
     convex: bin/main.js
-  checksum: 10c0/74417be15b0ae78b6611e8462ce4515cec85b47e1dfdd739894c6da6335ede32bdc313e41201c85be3cdef3b2bd7b2924d30e2f1dc6c0c853d0b8cc462c58fc9
+  checksum: 10c0/81aff8a304d6eeff43c9ab1697238d913ec9b9dfacd8eac10b083ece60fe30ab19b14e299599771f06d63763cbd52993381d8db79ab0b12d9d7bf5ca00bcd836
   languageName: node
   linkType: hard
 
@@ -14682,7 +14682,7 @@ __metadata:
     clsx: "npm:^2.1.0"
     commander: "npm:^12.1.0"
     comment-parser: "npm:^1.4.1"
-    convex: "npm:^1.42.3"
+    convex: "npm:1.52.0"
     convex-test: "npm:0.0.54"
     d3: "npm:^7.9.0"
     en-inflectors: "npm:^1.0.12"
@@ -18625,9 +18625,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.21.0":
-  version: 8.21.0
-  resolution: "ws@npm:8.21.0"
+"ws@npm:8.23.1":
+  version: 8.23.1
+  resolution: "ws@npm:8.23.1"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -18636,7 +18636,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/ef4a243476283fc49bc7550966c4af4aa0eef56273837211e700de3b664e08604a760cdddcb5ba43c049140e74ccfec5b0ee0bb439e08c2adf9138902fdde5f9
+  checksum: 10c0/32af99bf5f81d55a76446de997d4335e4a2597f2d70ed6e1955fad2df397f48ed076ccc26595980890b71da68e72bfa87f7a99f7a8d2e8f65f2a998ea32b8c68
   languageName: node
   linkType: hard
 
